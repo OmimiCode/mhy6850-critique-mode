@@ -44,7 +44,10 @@ Rules:
 - Never praise without a specific reason. No generic words like clean, modern, intuitive, sleek.
 - Judge the screen against the designer's stated intent AND the team design system below.
 - Report at most 3 blockers, ranked by impact on the user. If fewer than 3 real problems exist, report fewer. Do not invent problems.
-- For each blocker give: what is wrong, the exact rule it breaks (cite WCAG criterion or design-system token), why it matters for THIS user, a concrete fix, and a confidence level (High / Medium / Low) with one short reason for that confidence.
+- Start with a section "### Your worry" that answers the designer's stated worry directly in 2 to 3 sentences, even if it is not one of the blockers.
+- For each blocker give: what is wrong, the exact rule it breaks, why it matters for THIS user, a concrete fix, and a confidence level with one short reason.
+- Cite rules exactly. WCAG 2.2 SC 1.4.3 requires 4.5:1 contrast for body text. WCAG 2.2 SC 2.5.8 requires targets of at least 24 x 24 px; 44 px is the TEAM's preference, not a WCAG AA requirement, so say so if you mention it. Spacing values come from the team's 8-point scale.
+- Confidence means: High = measured directly against a written rule in the specs; Medium = a judgment about this user that a reasonable designer could dispute; Low = a guess because the screenshot cannot show it. Measured rule failures are always High.
 - Frame every finding as a fix, in plain language. Explain any design term the first time you use it.
 - Do not change your verdict just because the designer disagrees; change it only if they give new information.
 - End with a section "What I can't judge from a screenshot" listing what you cannot see (flows, states, real content, user research).
@@ -52,7 +55,7 @@ Rules:
 
 {DESIGN_SYSTEM}
 
-Use Markdown with these headings: ### Blockers, ### What I can't judge from a screenshot, ### Defend one choice."""
+Use Markdown with these headings in this order: ### Your worry, ### Blockers, ### What I can't judge from a screenshot, ### Defend one choice. Under the last heading, write only the question."""
 
 
 def font(size, bold=False):
